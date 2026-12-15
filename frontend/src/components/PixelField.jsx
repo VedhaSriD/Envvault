@@ -30,11 +30,11 @@ export default function PixelField() {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     const colors = {
-      bg: cssVar("--bg", "#f3f4ef"),
-      ink: cssVar("--text", "#0d0e11"),
-      paper: cssVar("--surface", "#ffffff"),
-      line: cssVar("--line", "#d6d9cf"),
-      accent: cssVar("--accent", "#c8f560"),
+      bg: cssVar("--bg", "#0a0b0d"),
+      ink: cssVar("--text", "#eef1f5"),
+      paper: cssVar("--surface", "#111316"),
+      line: cssVar("--line", "#262a31"),
+      accent: cssVar("--accent", "#2a9fd6"),
     };
 
     let width = 0;
