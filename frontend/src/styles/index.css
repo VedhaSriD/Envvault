@@ -1,24 +1,24 @@
-/* Graphite Terminal, light edition.
-   Palette and fonts from the dark Option 2, inverted for a light background.
-   Lime is used as a fill with ink text; text accents use a deeper olive for contrast. */
+/* Obsidian Terminal, dark edition.
+   Jet black background, cerulean blue primary accent, neon rose alert accent.
+   Text on cerulean buttons is #04121a. */
 
 :root {
-  --bg: #f3f4ef;
-  --surface: #ffffff;
-  --surface-2: #e9ebe4;
-  --text: #0d0e11;
-  --muted: #5e646e;
-  --line: #d6d9cf;
-  --accent: #c8f560;
-  --accent-ink: #3f5f00;
-  --danger: #b42318;
-  --danger-bg: #fdecea;
-  --warn: #b7791f;
+  --bg: #0a0b0d;
+  --surface: #111316;
+  --surface-2: #181b20;
+  --text: #eef1f5;
+  --muted: #8b93a1;
+  --line: #262a31;
+  --accent: #2a9fd6;
+  --accent-ink: #04121a;
+  --danger: #ff3d8b;
+  --danger-bg: rgba(255, 61, 139, 0.12);
+  --warn: #ff3d8b;
   --radius: 10px;
-  --sans: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --sans: "Pixelify Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
   --pixel: "Silkscreen", "JetBrains Mono", monospace;
-  color-scheme: light;
+  color-scheme: dark;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -34,7 +34,7 @@ body {
   font-family: var(--sans);
   color: var(--text);
   background-color: var(--bg);
-  background-image: radial-gradient(rgba(13, 14, 17, 0.07) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(238, 241, 245, 0.05) 1px, transparent 1px);
   background-size: 24px 24px;
   -webkit-font-smoothing: antialiased;
 }
@@ -64,7 +64,7 @@ code, .mono { font-family: var(--mono); }
   font-size: 11px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--accent-ink);
+  color: var(--accent);
   margin-bottom: 10px;
 }
 
@@ -1359,29 +1359,29 @@ label[for],
 /* ============ JET BLACK · HOT PINK · CHARTREUSE ============ */
 
 :root {
-  --bg: #0a0a0a;
-  --surface: #141414;
-  --surface-2: #1c1c1c;
-  --text: #f4f4ef;
-  --muted: #9b9b95;
-  --line: #2b2b2b;
-  --accent: #d4ff3a;        /* chartreuse: active states, primary actions */
-  --accent-ink: #d4ff3a;    /* chartreuse text on black */
-  --danger: #ff2e88;        /* hot pink: revoke, delete, errors */
-  --danger-bg: rgba(255, 46, 136, 0.12);
-  --warn: #ffb84d;
-  --on-accent: #0a0a0a;     /* text placed on chartreuse */
+  --bg: #0a0b0d;
+  --surface: #111316;
+  --surface-2: #181b20;
+  --text: #eef1f5;
+  --muted: #8b93a1;
+  --line: #262a31;
+  --accent: #2a9fd6;        /* cerulean blue: primary actions, active states */
+  --accent-ink: #2a9fd6;    /* cerulean text on dark */
+  --danger: #ff3d8b;        /* neon rose: danger & attention states only */
+  --danger-bg: rgba(255, 61, 139, 0.12);
+  --warn: #ff3d8b;
+  --on-accent: #04121a;     /* text placed on cerulean buttons */
   color-scheme: dark;
 }
 
 body {
   background-color: var(--bg);
-  background-image: radial-gradient(rgba(212, 255, 58, 0.06) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(238, 241, 245, 0.05) 1px, transparent 1px);
   background-size: 24px 24px;
 }
 
 .navbar {
-  background: rgba(10, 10, 10, 0.92);
+  background: rgba(10, 11, 13, 0.92);
   border-bottom-color: var(--line);
 }
 
@@ -1391,11 +1391,11 @@ body {
 }
 
 .nav-item.active::after {
-  background: var(--danger);
+  background: var(--accent);
   box-shadow: none;
 }
 
-/* Text on chartreuse must be black */
+/* Text on cerulean must be #04121a */
 .btn-primary,
 .hero-accent,
 .tab.active .tab-text,
@@ -1830,3 +1830,62 @@ select:focus {
 /* 4. Keep hover shadows chartreuse, pink is reserved for danger */
 .btn:hover { box-shadow: 3px 3px 0 var(--accent); }
 .btn-danger:hover { box-shadow: 3px 3px 0 var(--danger); }
+
+
+/* ==========================================================================
+   Obsidian & Cerulean final polish: 10px radius, 1px lines, no offset shadows
+   ========================================================================== */
+.card,
+.toast,
+.modal,
+.term,
+.btn,
+.btn-ghost,
+.btn-danger,
+.team-card,
+.stat-card {
+  border-radius: var(--radius);
+  box-shadow: none;
+}
+
+.card:hover,
+.btn:hover,
+.btn-ghost:hover,
+.btn-danger:hover {
+  box-shadow: none;
+}
+
+.btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #04121a;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 0 18px rgba(42, 159, 214, 0.35);
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+.input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(42, 159, 214, 0.25);
+}
+
+.alert-value,
+.stat-value.danger,
+.stat-value.is-alert,
+.stat-alert {
+  color: var(--danger);
+  text-shadow: 0 0 12px rgba(255, 61, 139, 0.45);
+}
+
+.section-backdrop {
+  opacity: 0.32;
+}
+
+.pixel-field {
+  opacity: 0.45;
+}
