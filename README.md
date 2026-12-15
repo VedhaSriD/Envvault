@@ -74,7 +74,28 @@ Usage:
 Set `ENVVAULT_SERVER` to point at another backend. Set `ENVVAULT_HOME` to keep
 separate local keys, for example one per user on the same machine.
 
+## Live Frontend
+
+Live URL: `<paste Vercel deployed URL here>`
+
+## Screenshots
+
+![Landing](docs/screenshots/landing.png)
+![Login](docs/screenshots/login.png)
+![Dashboard](docs/screenshots/dashboard.png)
+![Team Secrets](docs/screenshots/team-secrets.png)
+![Team Members](docs/screenshots/team-members.png)
+![Audit Log](docs/screenshots/audit-log.png)
+
+## Demo
+
+Demo video: <paste YouTube unlisted link here>
+
 ## Limitations (honest)
+
+- The browser never decrypts secrets; encryption and decryption happen only in the CLI.
+- Access tokens expire after 15 minutes, and there are no refresh tokens yet.
+- Frontend dev dependencies have moderate advisories that affect the dev server only (production builds are not affected), with a planned upgrade to Vite 8 and React Router 7.
 
 - Access tokens expire after 15 minutes. There are no refresh tokens yet.
 - Rotation stops future access. It cannot revoke plaintext a removed member has already read.
