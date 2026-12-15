@@ -76,7 +76,10 @@ separate local keys, for example one per user on the same machine.
 
 ## Live Frontend
 
-Live URL: `<paste Vercel deployed URL here>`
+Live URL: https://envvault-rose.vercel.app
+API: https://envvault-3vkq.onrender.com (FastAPI on Render, Postgres)
+
+The live site shows the interface; sign-in uses the hosted API, and accounts are separate from the local development database.
 
 ## Screenshots
 
