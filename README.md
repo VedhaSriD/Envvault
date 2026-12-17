@@ -90,10 +90,6 @@ The live site shows the interface; sign-in uses the hosted API, and accounts are
 ![Team Members](docs/screenshots/team-members.png)
 ![Audit Log](docs/screenshots/audit-log.png)
 
-## Demo
-
-Demo video: <paste YouTube unlisted link here>
-
 ## Limitations (honest)
 
 - The browser never decrypts secrets; encryption and decryption happen only in the CLI.
